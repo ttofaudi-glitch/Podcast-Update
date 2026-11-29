@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-11-30",
+   "title": "Omaha Morning Brief",
+   "dateline": "Monday, November 30, 2026",
+   "summary": "Stocks post their best week in more than a year but end November lower; Black Friday online sales hit a record $13.1 billion; OPEC and its allies defer 2027 quotas; European Union leaders fail to agree on Ukraine funding.",
+   "duration": 327.13,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 27.04
+    },
+    {
+     "heading": "Markets",
+     "start": 82.55
+    },
+    {
+     "heading": "Companies",
+     "start": 155.79
+    },
+    {
+     "heading": "The world",
+     "start": 210.18
+    },
+    {
+     "heading": "Coming up",
+     "start": 292.19
+    }
+   ]
+  },
+  {
    "id": "2026-11-27",
    "title": "Omaha Morning Brief",
    "dateline": "Friday, November 27, 2026",
