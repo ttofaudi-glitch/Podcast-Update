@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-01",
+   "title": "Omaha Morning Brief",
+   "dateline": "Tuesday, December 1, 2026",
+   "summary": "Stocks rise on the last day of November but the S&P 500 and Nasdaq post their worst November since 2008; Spain's conservatives and Vox win a majority; China's factories contract again; Cyber Monday heads for a record.",
+   "duration": 325.29,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 25.55
+    },
+    {
+     "heading": "Markets",
+     "start": 97.87
+    },
+    {
+     "heading": "Companies",
+     "start": 166.11
+    },
+    {
+     "heading": "The world",
+     "start": 231.69
+    },
+    {
+     "heading": "Coming up",
+     "start": 287.92
+    }
+   ]
+  },
+  {
    "id": "2026-11-30",
    "title": "Omaha Morning Brief",
    "dateline": "Monday, November 30, 2026",

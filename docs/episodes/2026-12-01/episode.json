@@ -1,0 +1,595 @@
+{
+ "id": "2026-12-01",
+ "title": "Omaha Morning Brief",
+ "dateline": "Tuesday, December 1, 2026",
+ "summary": "Stocks rise on the last day of November but the S&P 500 and Nasdaq post their worst November since 2008; Spain's conservatives and Vox win a majority; China's factories contract again; Cyber Monday heads for a record.",
+ "duration": 325.29,
+ "audio": "episodes/2026-12-01/briefing.mp3",
+ "sections": [
+  {
+   "heading": "The short version",
+   "start": 0.0,
+   "paragraphs": [
+    [
+     {
+      "i": 0,
+      "text": "Good morning, Warren.",
+      "start": 0.0,
+      "end": 1.28
+     },
+     {
+      "i": 1,
+      "text": "It is Tuesday, December 1st.",
+      "start": 1.56,
+      "end": 3.48
+     },
+     {
+      "i": 2,
+      "text": "American stocks rose on the last day of November, led by technology, but the S&P 500 and the Nasdaq still had their worst November since 2008.",
+      "start": 3.76,
+      "end": 14.36
+     },
+     {
+      "i": 3,
+      "text": "Spain's conservatives and the far-right Vox won a majority.",
+      "start": 14.64,
+      "end": 18.21
+     },
+     {
+      "i": 4,
+      "text": "China's factories contracted for a second month.",
+      "start": 18.49,
+      "end": 21.24
+     },
+     {
+      "i": 5,
+      "text": "Cyber Monday online sales are heading for a record.",
+      "start": 21.52,
+      "end": 24.42
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Rates and inflation",
+   "start": 25.55,
+   "paragraphs": [
+    [
+     {
+      "i": 6,
+      "text": "The 2-year Treasury yield rose to 4.74%, from 4.69% on Friday, while the 10-year held at 4.93%.",
+      "start": 25.55,
+      "end": 35.34
+     },
+     {
+      "i": 7,
+      "text": "The gap between them is now less than a fifth of a point.",
+      "start": 35.62,
+      "end": 38.63
+     },
+     {
+      "i": 8,
+      "text": "The 3-month bill pays 4.32%.",
+      "start": 38.91,
+      "end": 41.72
+     }
+    ],
+    [
+     {
+      "i": 9,
+      "text": "Futures markets still treat a quarter-point Federal Reserve increase on December 9th as nearly certain.",
+      "start": 42.0,
+      "end": 47.94
+     },
+     {
+      "i": 10,
+      "text": "Friday's November jobs report is the last major data before then; economists expect about 90,000 new jobs and unemployment at 4.1%.",
+      "start": 48.22,
+      "end": 58.9
+     }
+    ],
+    [
+     {
+      "i": 11,
+      "text": "China's official factory index was 49.4 in November, up from 49.3 but below 50 for a second month.",
+      "start": 59.18,
+      "end": 67.38
+     },
+     {
+      "i": 12,
+      "text": "Production grew, while new orders stayed weak.",
+      "start": 67.66,
+      "end": 70.13
+     }
+    ],
+    [
+     {
+      "i": 13,
+      "text": "Germany's inflation rate fell to 2.6% in November, from 2.8%.",
+      "start": 70.41,
+      "end": 75.91
+     },
+     {
+      "i": 14,
+      "text": "In Japan, Bank of Japan Governor Kazuo Ueda said the bank will make an appropriate decision at its December 17th and 18th meeting, which markets read as a strong signal of an increase to 1.5%.",
+      "start": 76.19,
+      "end": 90.08
+     },
+     {
+      "i": 15,
+      "text": "The yen is near 159.5 to the dollar, and the dollar index is near a 20-month high.",
+      "start": 90.36,
+      "end": 96.74
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Markets",
+   "start": 97.87,
+   "paragraphs": [
+    [
+     {
+      "i": 16,
+      "text": "On Monday the S&P 500 rose 0.65% to 7,345, the Nasdaq 1.45% to 24,479, and the Dow 0.1% to 50,824.",
+      "start": 97.87,
+      "end": 115.51
+     },
+     {
+      "i": 17,
+      "text": "For November, the S&P 500 fell 3.1%, the Nasdaq 3.8% and the Dow 1.8%.",
+      "start": 115.79,
+      "end": 124.31
+     },
+     {
+      "i": 18,
+      "text": "The S&P 500 remains about 6% below its October record.",
+      "start": 124.59,
+      "end": 129.39
+     }
+    ],
+    [
+     {
+      "i": 19,
+      "text": "Alphabet led, rising about 6%.",
+      "start": 129.67,
+      "end": 132.18
+     },
+     {
+      "i": 20,
+      "text": "Memory chipmakers rose again; Micron gained about 6%.",
+      "start": 132.46,
+      "end": 136.67
+     },
+     {
+      "i": 21,
+      "text": "Morgan Stanley replaced Nvidia with Broadcom as its top chip pick, while keeping a buy-equivalent rating on Nvidia.",
+      "start": 136.95,
+      "end": 143.94
+     }
+    ],
+    [
+     {
+      "i": 22,
+      "text": "Oil had its first monthly loss since June, falling nearly a fifth in November from October highs above $110, as Middle East exports continued despite attacks on tankers and a supply surplus grew.",
+      "start": 144.22,
+      "end": 157.81
+     },
+     {
+      "i": 23,
+      "text": "OPEC and its allies left targets unchanged on Sunday and postponed decisions on 2027.",
+      "start": 158.09,
+      "end": 164.98
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Companies",
+   "start": 166.11,
+   "paragraphs": [
+    [
+     {
+      "i": 24,
+      "text": "Adobe raised its Cyber Monday estimate to between $15.2 billion and $15.7 billion of online sales, up 7% to 10% from last year, after a record $13.1 billion on Black Friday.",
+      "start": 166.11,
+      "end": 182.2
+     },
+     {
+      "i": 25,
+      "text": "Mastercard says Black Friday store sales rose 3.8%.",
+      "start": 182.48,
+      "end": 186.87
+     }
+    ],
+    [
+     {
+      "i": 26,
+      "text": "Anthropic, which makes the system that writes this briefing, rose about 16% to $106.45, its second straight large gain.",
+      "start": 187.15,
+      "end": 197.33
+     },
+     {
+      "i": 27,
+      "text": "Reports offered no clear company-specific reason.",
+      "start": 197.61,
+      "end": 200.4
+     }
+    ],
+    [
+     {
+      "i": 28,
+      "text": "Merger Monday brought several deals.",
+      "start": 200.68,
+      "end": 202.8
+     },
+     {
+      "i": 29,
+      "text": "Swiss chemicals maker Clariant agreed to buy Ashland for $74 a share in cash, about $4.7 billion including debt.",
+      "start": 203.08,
+      "end": 212.82
+     },
+     {
+      "i": 30,
+      "text": "Spain's Puig agreed to buy 75% of the owner of Parfums de Marly for about 1.2 billion euros.",
+      "start": 213.1,
+      "end": 220.57
+     }
+    ],
+    [
+     {
+      "i": 31,
+      "text": "After the close, data security company Rubrik reported revenue up 32%, above forecasts, but its shares fell about 9% after hours.",
+      "start": 220.85,
+      "end": 230.56
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "The world",
+   "start": 231.69,
+   "paragraphs": [
+    [
+     {
+      "i": 32,
+      "text": "In Spain, with almost all votes counted, the People's Party won 132 seats and Vox 52, together 184, above the 176 needed for a majority.",
+      "start": 231.69,
+      "end": 243.14
+     },
+     {
+      "i": 33,
+      "text": "Alberto Nunez Feijoo is expected to become prime minister, ending Pedro Sanchez's government.",
+      "start": 243.42,
+      "end": 249.48
+     },
+     {
+      "i": 34,
+      "text": "Vox could enter government for the first time.",
+      "start": 249.76,
+      "end": 252.0
+     }
+    ],
+    [
+     {
+      "i": 35,
+      "text": "Russia's foreign minister, Sergei Lavrov, said Russia will not halt military operations while talks continue.",
+      "start": 252.28,
+      "end": 259.19
+     },
+     {
+      "i": 36,
+      "text": "The Kremlin hopes for another round of talks before year-end, but no date is set.",
+      "start": 259.47,
+      "end": 263.85
+     }
+    ],
+    [
+     {
+      "i": 37,
+      "text": "In the Strait of Hormuz, a regional maritime center says 17 tankers have been hit since November 1st and calls the threat severe.",
+      "start": 264.13,
+      "end": 272.21
+     },
+     {
+      "i": 38,
+      "text": "Iran says shipping restrictions stay until Washington accepts its terms.",
+      "start": 272.49,
+      "end": 276.76
+     }
+    ],
+    [
+     {
+      "i": 39,
+      "text": "In Israel, Gadi Eisenkot publicly rejected Benjamin Netanyahu's unity offer, saying \"This is not unity.\" His deadline is December 6th.",
+      "start": 277.04,
+      "end": 286.79
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Coming up",
+   "start": 287.92,
+   "paragraphs": [
+    [
+     {
+      "i": 40,
+      "text": "Today brings the manufacturing survey from the Institute for Supply Management, job openings, and euro-zone inflation for November, expected near 3.9% after 4% in October.",
+      "start": 287.92,
+      "end": 300.78
+     },
+     {
+      "i": 41,
+      "text": "Marvell, Okta and MongoDB report after the close.",
+      "start": 301.06,
+      "end": 304.8
+     },
+     {
+      "i": 42,
+      "text": "Wednesday brings the private payrolls report from ADP, and Salesforce and Snowflake.",
+      "start": 305.08,
+      "end": 310.43
+     },
+     {
+      "i": 43,
+      "text": "Thursday brings the services survey, and Kroger and Dollar General.",
+      "start": 310.71,
+      "end": 314.57
+     },
+     {
+      "i": 44,
+      "text": "Friday brings the jobs report, and Nvidia's delayed quarterly report is due.",
+      "start": 314.85,
+      "end": 319.55
+     },
+     {
+      "i": 45,
+      "text": "Government funding expires December 11th.",
+      "start": 319.83,
+      "end": 322.58
+     },
+     {
+      "i": 46,
+      "text": "That is the briefing.",
+      "start": 322.86,
+      "end": 324.01
+     },
+     {
+      "i": 47,
+      "text": "Have a good day.",
+      "start": 324.29,
+      "end": 325.29
+     }
+    ]
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Dow Jones Industrial Average",
+   "value": "50,823.73",
+   "change": "+0.10%",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,344.73",
+   "change": "+0.65%",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500, November",
+   "value": "",
+   "change": "(3.1%)",
+   "dir": "down"
+  },
+  {
+   "label": "Nasdaq Composite",
+   "value": "24,479.21",
+   "change": "+1.45%",
+   "dir": "up"
+  },
+  {
+   "label": "Nasdaq Composite, November",
+   "value": "",
+   "change": "(3.8%)",
+   "dir": "down"
+  },
+  {
+   "label": "10-year Treasury yield",
+   "value": "4.93%",
+   "change": "(0.01)",
+   "dir": "down"
+  },
+  {
+   "label": "2-year Treasury yield",
+   "value": "4.74%",
+   "change": "+0.05",
+   "dir": "up"
+  },
+  {
+   "label": "3-month Treasury bill",
+   "value": "4.32%",
+   "change": "(0.03)",
+   "dir": "down"
+  },
+  {
+   "label": "China official manufacturing index, November",
+   "value": "49.4",
+   "change": "from 49.3",
+   "dir": "up"
+  },
+  {
+   "label": "Anthropic",
+   "value": "$106.45",
+   "change": "+≈16%",
+   "dir": "up"
+  },
+  {
+   "label": "Black Friday online sales, Adobe",
+   "value": "$13.1 billion",
+   "change": "+11.1%",
+   "dir": "up"
+  }
+ ],
+ "numbers_note": "Closing levels for Monday, November 30, 2026, with changes for the day; monthly changes where marked. Treasury yields from the United States Treasury; yield changes are in percentage points for the day. Declines are in parentheses, the way an accountant writes them.",
+ "sources": [
+  {
+   "title": "CNBC: Stock market news for November 30, 2026",
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Motley Fool: S&P 500 and Nasdaq post worst November since 2008",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+  },
+  {
+   "title": "Yahoo Finance: Stocks rally to cap volatile month",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+  },
+  {
+   "title": "Vista Partners: Stocks rally into month-end",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+  },
+  {
+   "title": "Yahoo Finance: Micron, SK Hynix extend gains while Broadcom bumps Nvidia off top pick list",
+   "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
+  },
+  {
+   "title": "Yahoo Finance: Tech moves higher as Anthropic extends gains",
+   "url": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html"
+  },
+  {
+   "title": "NewsBreak/TradingKey: Nasdaq rises 1.45%, Anthropic surges 16%",
+   "url": "https://www.newsbreak.com/tradingkey-331884976/5039166614014-nasdaq-rises-1-45-as-tech-stocks-extend-last-week-s-rebound-anthropic-surges-16"
+  },
+  {
+   "title": "Bloomberg: Steady US job growth set to keep the Fed's focus on inflation",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation"
+  },
+  {
+   "title": "China State Council Information Office: Manufacturing index edges up",
+   "url": "http://english.scio.gov.cn/pressroom/2026-11/30/content_118794606.html"
+  },
+  {
+   "title": "CGTN: China's manufacturing index edges up to 49.4",
+   "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
+  },
+  {
+   "title": "Yahoo/ADVFN: Oil faces first monthly loss since June",
+   "url": "https://uk.finance.yahoo.com/news/brent-wti-rise-middle-east-102838382.html"
+  },
+  {
+   "title": "FXEmpire: Oil moves lower as OPEC maintains quotas",
+   "url": "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-moves-lower-as-opec-maintains-production-quotas-1648635"
+  },
+  {
+   "title": "Reuters via Lufkin Daily News: Wall Street ends up, led by Alphabet",
+   "url": "https://lufkindailynews.com/news_reuters/business/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/article_da675c81-8468-59e4-b350-30d3071585fa.html"
+  },
+  {
+   "title": "Benzinga: Stock market today, Anthropic, Alphabet",
+   "url": "https://www.benzinga.com/markets/equities/26/11/63718705/stock-market-today-anthropic-alphabet-ai-rebound-cybersecurity"
+  },
+  {
+   "title": "Destatis: German flash inflation, November",
+   "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+  },
+  {
+   "title": "Nikkei Asia: Bank of Japan chief signals strong chance of December hike",
+   "url": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike"
+  },
+  {
+   "title": "KELO/Reuters: Ueda says appropriate rate decision at next meeting",
+   "url": "https://kelo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/"
+  },
+  {
+   "title": "FXStreet: Gold retreats as US dollar hits 20-month high",
+   "url": "https://fxstreet.com/news/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831"
+  },
+  {
+   "title": "TipRanks: Dollar nears 20-month high, yen shy of 160",
+   "url": "https://www.tipranks.com/news/dollar-nears-20-month-high-as-euro-drops-below-1-09-and-yen-holds-shy-of-160"
+  },
+  {
+   "title": "Business Recorder: Oil heads for first monthly loss in five",
+   "url": "https://www.brecorder.com/news/40451259/oil-gains-but-heads-for-first-monthly-loss-in-five-on-middle-east-exports"
+  },
+  {
+   "title": "Quartz: The 2026 holiday shopping weekend by the numbers",
+   "url": "https://qz.com/the-2026-holiday-shopping-weekend-by-the-numbers"
+  },
+  {
+   "title": "mlq.ai: Cyber Monday heads for a record",
+   "url": "https://mlq.ai/news/cyber-monday-online-spending-heads-for-a-record-157-billion-adobe-says/"
+  },
+  {
+   "title": "Washington Post: Black Friday online spending climbs to $13.1 billion",
+   "url": "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/"
+  },
+  {
+   "title": "CNN: Black Friday shopping increase",
+   "url": "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase"
+  },
+  {
+   "title": "PCI Magazine: Clariant agrees to buy Ashland",
+   "url": "https://www.pcimag.com/articles/115606-clariant-agrees-to-buy-ashland-in-47-billion-deal"
+  },
+  {
+   "title": "JBizNews: Clariant to buy Ashland for $74 a share",
+   "url": "https://jbiznews.com/clariant-agrees-to-buy-ashland-for-74-a-share-in-a-4-7-billion-deal/"
+  },
+  {
+   "title": "Seeking Alpha: Puig and Artessence",
+   "url": "https://seekingalpha.com/news/4677251"
+  },
+  {
+   "title": "TheStreet: Rubrik third-quarter earnings",
+   "url": "https://www.thestreet.com/latest-news/rubrik-rbrk-q3-2027-earnings-call-stock-update"
+  },
+  {
+   "title": "CNBC: Spain election",
+   "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+  },
+  {
+   "title": "ABC: Spain election results",
+   "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758"
+  },
+  {
+   "title": "Euromaidan Press: Trump calls Kyiv's front-line offer positive",
+   "url": "https://euromaidanpress.com/2026/11/30/trump-calls-kyivs-front-line-ceasefire-offer-positive-but-says-well-see-on-a-g20-invite-for-zelenskyy/"
+  },
+  {
+   "title": "Mezha: The Kremlin hopes for talks",
+   "url": "https://mezha.net/eng/news/mezha-bad8b21397ce7fbc3e666eff_the_kremlin_hopes"
+  },
+  {
+   "title": "The Hill: Iran, Strait of Hormuz, US blockade",
+   "url": "https://thehill.com/policy/defense/6248765-iran-strait-of-hormuz-us-blockade-tehran/"
+  },
+  {
+   "title": "Times of Israel: Unity talks said to collapse",
+   "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
+  },
+  {
+   "title": "Plataforma Media: Netanyahu and Eisenkot fail to reach deal",
+   "url": "https://www.plataformamedia.com/en/2026/11/30/netanyahu-and-eisenkot-fail-to-reach-coalition-deal-with-major-differences-remaining/"
+  },
+  {
+   "title": "Yahoo Finance: What to expect this week, Marvell, Okta",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-mrvl-okta-084135657.html"
+  },
+  {
+   "title": "StockTitan: Earnings calendar, week of November 30",
+   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+  },
+  {
+   "title": "Admiral Markets: Euro-zone inflation flash preview",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-november-2026-flash-preview"
+  },
+  {
+   "title": "United States Treasury daily yield curve rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  }
+ ]
+}
