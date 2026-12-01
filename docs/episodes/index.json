@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-02",
+   "title": "Omaha Morning Brief",
+   "dateline": "Wednesday, December 2, 2026",
+   "summary": "The 10-year Treasury yield returns above 5% on strong job openings; oil jumps nearly 5% as Iran says three tankers hit mines; euro-zone inflation falls to 3.7%; Jensen Huang testifies in private to Congress.",
+   "duration": 326.3,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 24.31
+    },
+    {
+     "heading": "Markets",
+     "start": 96.31
+    },
+    {
+     "heading": "Companies",
+     "start": 165.5
+    },
+    {
+     "heading": "The world",
+     "start": 244.09
+    },
+    {
+     "heading": "Coming up",
+     "start": 290.36
+    }
+   ]
+  },
+  {
    "id": "2026-12-01",
    "title": "Omaha Morning Brief",
    "dateline": "Tuesday, December 1, 2026",
