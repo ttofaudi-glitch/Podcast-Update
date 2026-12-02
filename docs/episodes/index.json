@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-03",
+   "title": "Omaha Morning Brief",
+   "dateline": "Thursday, December 3, 2026",
+   "summary": "The Dow rises for a seventh day while technology slips; Salesforce falls after a weak forecast; private payrolls rise 76,000; the yen passes 161 to the dollar; Iran reports more tanker mine strikes.",
+   "duration": 318.7,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 25.12
+    },
+    {
+     "heading": "Markets",
+     "start": 73.8
+    },
+    {
+     "heading": "Companies",
+     "start": 138.86
+    },
+    {
+     "heading": "The world",
+     "start": 228.14
+    },
+    {
+     "heading": "Coming up",
+     "start": 290.16
+    }
+   ]
+  },
+  {
    "id": "2026-12-02",
    "title": "Omaha Morning Brief",
    "dateline": "Wednesday, December 2, 2026",
