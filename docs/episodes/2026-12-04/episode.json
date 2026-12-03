@@ -1,0 +1,585 @@
+{
+ "id": "2026-12-04",
+ "title": "Omaha Morning Brief",
+ "dateline": "Friday, December 4, 2026",
+ "summary": "Jobless claims fall to their lowest since 1969 and services activity accelerates; senators grill Jensen Huang; oil falls 2.5%; the November jobs report comes today and the Federal Reserve decides next week.",
+ "duration": 324.11,
+ "audio": "episodes/2026-12-04/briefing.mp3",
+ "sections": [
+  {
+   "heading": "The short version",
+   "start": 0.0,
+   "paragraphs": [
+    [
+     {
+      "i": 0,
+      "text": "Good morning, Warren.",
+      "start": 0.0,
+      "end": 1.28
+     },
+     {
+      "i": 1,
+      "text": "It is Friday, December 4th.",
+      "start": 1.56,
+      "end": 3.48
+     },
+     {
+      "i": 2,
+      "text": "New claims for unemployment benefits fell to their lowest level since 1969, and the services economy grew faster than expected.",
+      "start": 3.76,
+      "end": 12.78
+     },
+     {
+      "i": 3,
+      "text": "Stocks ended mixed.",
+      "start": 13.06,
+      "end": 14.41
+     },
+     {
+      "i": 4,
+      "text": "Senators of both parties questioned Jensen Huang for more than three hours.",
+      "start": 14.69,
+      "end": 19.3
+     },
+     {
+      "i": 5,
+      "text": "Oil fell 2.5%.",
+      "start": 19.58,
+      "end": 21.43
+     },
+     {
+      "i": 6,
+      "text": "The November jobs report comes out today, and the Federal Reserve decides on rates next Wednesday.",
+      "start": 21.71,
+      "end": 27.41
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Rates and inflation",
+   "start": 28.54,
+   "paragraphs": [
+    [
+     {
+      "i": 7,
+      "text": "Initial jobless claims fell to 181,000 in the week of Thanksgiving, well below forecasts near 195,000; the holiday may have exaggerated the drop.",
+      "start": 28.54,
+      "end": 40.25
+     }
+    ],
+    [
+     {
+      "i": 8,
+      "text": "The Institute for Supply Management's services index rose to 55.8 in November, its highest since February, with new orders at 61.9.",
+      "start": 40.53,
+      "end": 50.54
+     },
+     {
+      "i": 9,
+      "text": "Its employment measure fell below 50, and its prices measure eased to 68.5.",
+      "start": 50.82,
+      "end": 56.3
+     }
+    ],
+    [
+     {
+      "i": 10,
+      "text": "The 10-year Treasury yield rose to 5.08%, its third close above 5% this week, and the 2-year to 4.86%.",
+      "start": 56.58,
+      "end": 66.22
+     },
+     {
+      "i": 11,
+      "text": "The 3-month bill pays 4.34%.",
+      "start": 66.5,
+      "end": 69.42
+     },
+     {
+      "i": 12,
+      "text": "Futures markets still see a quarter-point Federal Reserve increase next Wednesday as very likely.",
+      "start": 69.7,
+      "end": 75.34
+     }
+    ],
+    [
+     {
+      "i": 13,
+      "text": "Japan's finance minister and Treasury Secretary Bessent spoke by phone and agreed to coordinate closely on currencies with a high sense of urgency.",
+      "start": 75.62,
+      "end": 85.19
+     },
+     {
+      "i": 14,
+      "text": "The yen is near 160.7 per dollar.",
+      "start": 85.47,
+      "end": 88.52
+     },
+     {
+      "i": 15,
+      "text": "No intervention has been reported.",
+      "start": 88.8,
+      "end": 90.9
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Markets",
+   "start": 92.03,
+   "paragraphs": [
+    [
+     {
+      "i": 16,
+      "text": "The S&P 500 was little changed at 7,406, the Nasdaq rose 0.34% to 24,773, and the Dow fell 0.2% to 51,157, ending a seven-day winning streak.",
+      "start": 92.03,
+      "end": 110.16
+     },
+     {
+      "i": 17,
+      "text": "Salesforce fell about 9%.",
+      "start": 110.44,
+      "end": 112.34
+     },
+     {
+      "i": 18,
+      "text": "Cybersecurity stocks such as Zscaler and CrowdStrike jumped about 14% after a National Security Agency warning about threats to encryption, while bitcoin dropped sharply.",
+      "start": 112.62,
+      "end": 123.99
+     }
+    ],
+    [
+     {
+      "i": 19,
+      "text": "Brent crude settled at $92.94 a barrel, down 2.5%, and West Texas Intermediate at $84.36, down 3%, as rising American inventories outweighed Iran's claims of more tanker mine strikes near the Strait of Hormuz, which remain unconfirmed.",
+      "start": 124.27,
+      "end": 144.21
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Companies",
+   "start": 145.34,
+   "paragraphs": [
+    [
+     {
+      "i": 20,
+      "text": "At the Senate Banking Committee, Republicans and Democrats pressed Jensen Huang on whether Nvidia's top chips were diverted to China and on his relationship with a former Megaspeed executive accused of ties to Chinese intelligence.",
+      "start": 145.34,
+      "end": 160.02
+     },
+     {
+      "i": 21,
+      "text": "Committee members signaled they would subpoena Nvidia board members, and Commerce Secretary Howard Lutnick agreed to testify.",
+      "start": 160.3,
+      "end": 167.81
+     },
+     {
+      "i": 22,
+      "text": "Nvidia said Mr.",
+      "start": 168.09,
+      "end": 169.44
+     },
+     {
+      "i": 23,
+      "text": "Huang made clear its compliance with export laws.",
+      "start": 169.72,
+      "end": 172.55
+     },
+     {
+      "i": 24,
+      "text": "Its delayed quarterly report is due today.",
+      "start": 172.83,
+      "end": 175.26
+     }
+    ],
+    [
+     {
+      "i": 25,
+      "text": "Kroger earned $1.23 a share, above forecasts, and raised its profit outlook, but sales at existing stores rose only 0.1%, and it warned grocery inflation will build next year.",
+      "start": 175.54,
+      "end": 189.56
+     },
+     {
+      "i": 26,
+      "text": "Dollar General beat profit forecasts and plans up to $400 million more in buybacks this quarter.",
+      "start": 189.84,
+      "end": 196.39
+     },
+     {
+      "i": 27,
+      "text": "Hormel fell about 14%, to its lowest since 2013, on a weak outlook.",
+      "start": 196.67,
+      "end": 202.26
+     },
+     {
+      "i": 28,
+      "text": "Hershey agreed to buy protein bar maker BUILT for $2.8 billion in cash.",
+      "start": 202.54,
+      "end": 207.74
+     }
+    ],
+    [
+     {
+      "i": 29,
+      "text": "Anthropic, which makes the system that writes this briefing, rose about 8% to a record $121.04.",
+      "start": 208.02,
+      "end": 216.3
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "The world",
+   "start": 217.43,
+   "paragraphs": [
+    [
+     {
+      "i": 30,
+      "text": "The Trade Representative formally published the proposed tariff on European Union goods: 15%, possibly rising to 20%, with cars, steel, aluminum, patented medicines and chips excluded.",
+      "start": 217.43,
+      "end": 230.85
+     },
+     {
+      "i": 31,
+      "text": "The European Commission said it rejects the reasoning and will examine the findings.",
+      "start": 231.13,
+      "end": 235.97
+     },
+     {
+      "i": 32,
+      "text": "Nothing takes effect before next year.",
+      "start": 236.25,
+      "end": 238.34
+     }
+    ],
+    [
+     {
+      "i": 33,
+      "text": "The Wall Street Journal reports that Secretary of State Rubio told allies of the North Atlantic alliance Russia is not serious about a peace deal, while the American envoys told senators that Russia wants a lasting settlement.",
+      "start": 238.62,
+      "end": 252.53
+     }
+    ],
+    [
+     {
+      "i": 34,
+      "text": "In Spain, the People's Party and Vox opened formal talks to form a government, with a confidence vote expected in January.",
+      "start": 252.81,
+      "end": 260.56
+     },
+     {
+      "i": 35,
+      "text": "In France, the government is weighing forcing its budget through without a vote, which could bring a no-confidence motion.",
+      "start": 260.84,
+      "end": 267.51
+     }
+    ],
+    [
+     {
+      "i": 36,
+      "text": "In Israel, Gadi Eisenkot's coalition depends on two ultra-Orthodox rabbis who have rejected two draft agreements over military service exemptions.",
+      "start": 267.79,
+      "end": 277.71
+     },
+     {
+      "i": 37,
+      "text": "His deadline is Sunday.",
+      "start": 277.99,
+      "end": 279.47
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Next week",
+   "start": 280.6,
+   "paragraphs": [
+    [
+     {
+      "i": 38,
+      "text": "Today brings the November jobs report, with about 90,000 jobs and 4.1% unemployment expected, and a decision from the Reserve Bank of India.",
+      "start": 280.6,
+      "end": 291.07
+     },
+     {
+      "i": 39,
+      "text": "On Sunday, Israel's coalition deadline expires.",
+      "start": 291.35,
+      "end": 294.57
+     },
+     {
+      "i": 40,
+      "text": "The Reserve Bank of Australia decides on Tuesday, where a hold is expected.",
+      "start": 294.85,
+      "end": 299.31
+     },
+     {
+      "i": 41,
+      "text": "The Federal Reserve announces its decision on Wednesday, with new projections, and Broadcom and Adobe report that evening.",
+      "start": 299.59,
+      "end": 307.04
+     },
+     {
+      "i": 42,
+      "text": "November consumer prices come out Thursday, along with Costco's results.",
+      "start": 307.32,
+      "end": 311.69
+     },
+     {
+      "i": 43,
+      "text": "Government funding runs out on Friday the 11th; Senator Lankford says Congress is working on a stopgap to keep the government open through the holidays.",
+      "start": 311.97,
+      "end": 321.4
+     },
+     {
+      "i": 44,
+      "text": "That is the briefing.",
+      "start": 321.68,
+      "end": 322.83
+     },
+     {
+      "i": 45,
+      "text": "Have a good day.",
+      "start": 323.11,
+      "end": 324.11
+     }
+    ]
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Dow Jones Industrial Average",
+   "value": "51,156.87",
+   "change": "(0.20%)",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,405.98",
+   "change": "+0.06%",
+   "dir": "up"
+  },
+  {
+   "label": "Nasdaq Composite",
+   "value": "24,773.02",
+   "change": "+0.34%",
+   "dir": "up"
+  },
+  {
+   "label": "10-year Treasury yield",
+   "value": "5.08%",
+   "change": "+0.01",
+   "dir": "up"
+  },
+  {
+   "label": "2-year Treasury yield",
+   "value": "4.86%",
+   "change": "0.00",
+   "dir": "flat"
+  },
+  {
+   "label": "3-month Treasury bill",
+   "value": "4.34%",
+   "change": "+0.01",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude (February), per barrel",
+   "value": "$92.94",
+   "change": "(2.51%)",
+   "dir": "down"
+  },
+  {
+   "label": "West Texas Intermediate, per barrel",
+   "value": "$84.36",
+   "change": "(3.02%)",
+   "dir": "down"
+  },
+  {
+   "label": "Initial jobless claims, week to November 28",
+   "value": "181,000",
+   "change": "from 191,000",
+   "dir": "down"
+  },
+  {
+   "label": "ISM services index, November",
+   "value": "55.8",
+   "change": "from 54.5",
+   "dir": "up"
+  }
+ ],
+ "numbers_note": "Closing levels for Thursday, December 3, 2026, with changes for the day. Treasury yields from the United States Treasury; yield changes are in percentage points for the day. Declines are in parentheses, the way an accountant writes them.",
+ "sources": [
+  {
+   "title": "Yahoo Finance: Stock market today, December 3",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+  },
+  {
+   "title": "Free Malaysia Today/Reuters: Wall Street ends mixed after senators grill Nvidia CEO",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+  },
+  {
+   "title": "24/7 Wall St: S&P 500 closes at 7,405",
+   "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
+  },
+  {
+   "title": "Proactive Investors: Wall Street closes mixed",
+   "url": "https://www.proactiveinvestors.com/companies/news/1102873/markets-live-bitcoin-drops-below-53-000-as-crypto-stocks-sink-and-us-futures-slide-1102873.html"
+  },
+  {
+   "title": "StockAnalysis: Jobless claims fall to 181,000",
+   "url": "https://stockanalysis.com/news/jobless-claims-december-3-2026/"
+  },
+  {
+   "title": "Korea Times: US weekly jobless claims fall to 57.5-year low",
+   "url": "https://www.koreatimes.co.kr/world/20261204/us-weekly-jobless-claims-fall-to-575-year-low"
+  },
+  {
+   "title": "mlq.ai: Jobless claims fall to 181,000",
+   "url": "https://mlq.ai/news/us-jobless-claims-fall-to-181000-the-lowest-weekly-reading-of-2026/"
+  },
+  {
+   "title": "ISM via PR Newswire: Services index at 55.8%",
+   "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+  },
+  {
+   "title": "Kalkine: Services index highest since February",
+   "url": "https://kalkine.com/news/general-news/ism-services-pmi-rises-to-558-in-november-highest-since-february-as-new-orders-reach-619"
+  },
+  {
+   "title": "Bloomberg: Bessent and Katayama discuss markets",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop"
+  },
+  {
+   "title": "Nikkei Asia: Japan and US finance chiefs affirm currency vigilance",
+   "url": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens"
+  },
+  {
+   "title": "Newsquawk: WTI settles at $84.36, Brent at $92.94",
+   "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl"
+  },
+  {
+   "title": "investingLive: WTI crude settles at $84.36",
+   "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-84-36-as-sellers-eye-the-200-hour-moving-average/"
+  },
+  {
+   "title": "WiseVoter: Oil settles lower on rising inventories",
+   "url": "https://wisevoter.com/world/2026/12/03/wti-crude-settles-lower-rising-us-inventories"
+  },
+  {
+   "title": "CNBC: Jensen Huang hearing takeaways",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+  },
+  {
+   "title": "CBS News: Key takeaways from Huang's Senate testimony",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
+  },
+  {
+   "title": "ABC7: Huang hearing live updates",
+   "url": "https://abc7news.com/live-updates/nvidia-ceo-jensen-huang-public-testimony-senate-banking-committee/20111461/"
+  },
+  {
+   "title": "Motley Fool: Cybersecurity stocks soar as Nvidia faces Congress",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "title": "Kiplinger: Dow snaps winning streak",
+   "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+  },
+  {
+   "title": "Benzinga: Kroger warns grocery inflation will build in 2027",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/63842020/kroger-warns-grocery-inflation-will-build-in-2027"
+  },
+  {
+   "title": "Yahoo Finance: Kroger third-quarter earnings",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kroger-kr-q3-earnings-revenues-115502272.html"
+  },
+  {
+   "title": "Dollar General: Third-quarter 2026 results",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/03/dollar-general-corporation-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "GuruFocus: Dollar General third quarter",
+   "url": "https://www.gurufocus.com/news/9237352/dollar-general-q3-2026-eps-beats-at-149-revenue-misses-at-111-billion"
+  },
+  {
+   "title": "Seeking Alpha: Hormel loses 14%",
+   "url": "https://seekingalpha.com/news/4679184-hormel-foods-loses-14-percent-amid-below-estimate-results-and-outlook"
+  },
+  {
+   "title": "CSP Daily News: Hershey to buy BUILT Brands",
+   "url": "https://www.cspdailynews.com/snacks-candy/hershey-agrees-buy-protein-bar-maker-built-brands-28b"
+  },
+  {
+   "title": "Quartz: Hershey BUILT Brands acquisition",
+   "url": "https://qz.com/hershey-built-brands-acquisition-protein-bars-120326"
+  },
+  {
+   "title": "CNBC: Anthropic quote",
+   "url": "https://www.cnbc.com/quotes/ANT"
+  },
+  {
+   "title": "Benzinga: Anthropic record, cybersecurity rally",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63846208/stock-market-today-anthropic-record-cybersecurity-rally-bitcoin-post-quantum"
+  },
+  {
+   "title": "Motley Fool: December 9 could be a huge day",
+   "url": "https://fool.com/investing/2026/12/01/dec-9-could-be-a-huge-day-for-the-stock-market"
+  },
+  {
+   "title": "MarketBeat: Broadcom earnings, December 9",
+   "url": "https://www.marketbeat.com/earnings/reports/2026-12-9-broadcom-inc-stock/"
+  },
+  {
+   "title": "Earnings Watcher: Earnings next week",
+   "url": "https://earnings-watcher.com/earnings-next-week"
+  },
+  {
+   "title": "Federal Register: Section 301 notice on the European Union",
+   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/03/2026-24543.html"
+  },
+  {
+   "title": "Poland.us: Section 301 tariff on EU goods",
+   "url": "https://poland.us/en/ustr-section-301-tariff-eu-goods-15-percent/"
+  },
+  {
+   "title": "Kyiv Independent: Rubio casts doubt on Russian seriousness",
+   "url": "https://kyivindependent.com/marco-rubio-casts-doubt-on-russian-seriousness-in-peace-talks-wsj-reports"
+  },
+  {
+   "title": "investingLive: Rubio told NATO Russia isn't serious",
+   "url": "https://investinglive.com/news/rubio-told-nato-russia-isn-t-serious-about-ukraine-peace-talks-wsj-reports"
+  },
+  {
+   "title": "The Local: Spanish right and far right begin talks",
+   "url": "https://www.thelocal.es/20261203/spanish-right-and-far-right-begin-talks-to-form-next-government"
+  },
+  {
+   "title": "France 24: PP and Vox open negotiations",
+   "url": "https://france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria"
+  },
+  {
+   "title": "ThePrint: French PM takes step toward passing budget without a vote",
+   "url": "https://theprint.in/world/french-pm-takes-step-towards-passing-budget-without-a-vote/3115685/"
+  },
+  {
+   "title": "AP via ClickOnDetroit: Eisenkot's coalition talks hinge on two rabbis",
+   "url": "https://www.clickondetroit.com/news/world/2026/12/03/eisenkots-coalition-talks-hinge-on-2-ultra-orthodox-rabbis-ahead-of-a-sunday-deadline-in-israel/"
+  },
+  {
+   "title": "KSWO: Lankford says Congress is working on stopgap",
+   "url": "https://www.kswo.com/2026/12/03/lankford-says-congress-is-working-stopgap-bill-keep-government-open-through-holidays/"
+  },
+  {
+   "title": "Fifth Third: Economic weekly",
+   "url": "https://www.53.com/content/fifth-third/en/financial-insights/business/fifth-third-economic-weekly-with-bill-adams/economic-weekly-dec-01-2026.html"
+  },
+  {
+   "title": "United States Treasury daily yield curve rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  }
+ ]
+}

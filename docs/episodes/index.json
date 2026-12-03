@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-04",
+   "title": "Omaha Morning Brief",
+   "dateline": "Friday, December 4, 2026",
+   "summary": "Jobless claims fall to their lowest since 1969 and services activity accelerates; senators grill Jensen Huang; oil falls 2.5%; the November jobs report comes today and the Federal Reserve decides next week.",
+   "duration": 324.11,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 28.54
+    },
+    {
+     "heading": "Markets",
+     "start": 92.03
+    },
+    {
+     "heading": "Companies",
+     "start": 145.34
+    },
+    {
+     "heading": "The world",
+     "start": 217.43
+    },
+    {
+     "heading": "Next week",
+     "start": 280.6
+    }
+   ]
+  },
+  {
    "id": "2026-12-03",
    "title": "Omaha Morning Brief",
    "dateline": "Thursday, December 3, 2026",
