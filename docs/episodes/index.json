@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-07",
+   "title": "Omaha Morning Brief",
+   "dateline": "Monday, December 7, 2026",
+   "summary": "Payrolls fall by 6,000 in November while unemployment dips to 4%; Nvidia delays its quarterly report and discloses control weaknesses; the Federal Reserve decides Wednesday.",
+   "duration": 320.04,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 27.32
+    },
+    {
+     "heading": "Markets",
+     "start": 100.53
+    },
+    {
+     "heading": "Companies",
+     "start": 156.25
+    },
+    {
+     "heading": "The world",
+     "start": 226.76
+    },
+    {
+     "heading": "Coming up",
+     "start": 291.98
+    }
+   ]
+  },
+  {
    "id": "2026-12-04",
    "title": "Omaha Morning Brief",
    "dateline": "Friday, December 4, 2026",
