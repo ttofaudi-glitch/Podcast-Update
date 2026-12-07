@@ -1,0 +1,577 @@
+{
+ "id": "2026-12-08",
+ "title": "Omaha Morning Brief",
+ "dateline": "Tuesday, December 8, 2026",
+ "summary": "Stocks fall as Nvidia slides again and Tesla drops 10% after merger talks with SpaceX end; Eli Lilly announces a $30 billion buyback; Iran claims more tanker mine strikes; the Federal Reserve decides Wednesday.",
+ "duration": 319.34,
+ "audio": "episodes/2026-12-08/briefing.mp3",
+ "sections": [
+  {
+   "heading": "The short version",
+   "start": 0.0,
+   "paragraphs": [
+    [
+     {
+      "i": 0,
+      "text": "Good morning, Warren.",
+      "start": 0.0,
+      "end": 1.28
+     },
+     {
+      "i": 1,
+      "text": "It is Tuesday, December 8th.",
+      "start": 1.56,
+      "end": 3.46
+     },
+     {
+      "i": 2,
+      "text": "American stocks fell for a second day, led by technology.",
+      "start": 3.74,
+      "end": 7.19
+     },
+     {
+      "i": 3,
+      "text": "Nvidia fell almost 6% more, and Tesla dropped about 10% after it and SpaceX ended talks on a merger.",
+      "start": 7.47,
+      "end": 14.98
+     },
+     {
+      "i": 4,
+      "text": "Eli Lilly authorized a $30 billion share buyback.",
+      "start": 15.26,
+      "end": 18.61
+     },
+     {
+      "i": 5,
+      "text": "The Federal Reserve announces its decision tomorrow.",
+      "start": 18.89,
+      "end": 21.86
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Rates and inflation",
+   "start": 22.99,
+   "paragraphs": [
+    [
+     {
+      "i": 6,
+      "text": "Treasury yields were steady.",
+      "start": 22.99,
+      "end": 24.46
+     },
+     {
+      "i": 7,
+      "text": "The 10-year held at 5.01% and the 2-year at 4.79%.",
+      "start": 24.74,
+      "end": 30.5
+     },
+     {
+      "i": 8,
+      "text": "The 3-month bill rose to 4.37%, so cash now pays within about two-thirds of a point of the 10-year bond.",
+      "start": 30.78,
+      "end": 38.89
+     }
+    ],
+    [
+     {
+      "i": 9,
+      "text": "The Federal Reserve meets today and tomorrow.",
+      "start": 39.17,
+      "end": 41.51
+     },
+     {
+      "i": 10,
+      "text": "Futures markets price a quarter-point increase, to a range of 4% to 4.25%, as very likely, despite Friday's report of 6,000 lost jobs.",
+      "start": 41.79,
+      "end": 52.87
+     },
+     {
+      "i": 11,
+      "text": "November consumer prices come out Thursday; the Wall Street Journal's survey expects prices down 0.1% for the month and up 3.7% from a year earlier, with core prices up 2.9%.",
+      "start": 53.15,
+      "end": 67.01
+     }
+    ],
+    [
+     {
+      "i": 12,
+      "text": "A $58 billion auction of 3-year Treasury notes drew strong demand, with foreign and other indirect bidders taking about 70%.",
+      "start": 67.29,
+      "end": 76.51
+     },
+     {
+      "i": 13,
+      "text": "Ten-year notes are auctioned today.",
+      "start": 76.79,
+      "end": 78.62
+     }
+    ],
+    [
+     {
+      "i": 14,
+      "text": "In China, the Politburo pledged more proactive fiscal policy next year, with priority on domestic demand and jobs.",
+      "start": 78.9,
+      "end": 86.58
+     },
+     {
+      "i": 15,
+      "text": "November trade figures are due today; economists expect exports up about 30% from a year earlier, driven by demand for artificial intelligence hardware.",
+      "start": 86.86,
+      "end": 97.15
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Markets",
+   "start": 98.28,
+   "paragraphs": [
+    [
+     {
+      "i": 16,
+      "text": "The S&P 500 fell 1% to 7,223, the Nasdaq 1.5% to 23,826, and the Dow 0.7% to 50,421.",
+      "start": 98.28,
+      "end": 113.93
+     },
+     {
+      "i": 17,
+      "text": "The S&P 500 is now about 8% below its October record.",
+      "start": 114.21,
+      "end": 119.04
+     }
+    ],
+    [
+     {
+      "i": 18,
+      "text": "Chip stocks fell about 4% as a group.",
+      "start": 119.32,
+      "end": 121.85
+     },
+     {
+      "i": 19,
+      "text": "Bernstein downgraded Micron, saying memory chip prices are near a peak, and Micron fell about 7%.",
+      "start": 122.13,
+      "end": 129.39
+     },
+     {
+      "i": 20,
+      "text": "Intel and AMD also fell.",
+      "start": 129.67,
+      "end": 131.59
+     }
+    ],
+    [
+     {
+      "i": 21,
+      "text": "Reports of Monday's oil prices conflict, so I will not give a settlement figure.",
+      "start": 131.87,
+      "end": 136.52
+     },
+     {
+      "i": 22,
+      "text": "Brent traded near $92 to $93 during the day after several tanker attacks off the United Arab Emirates coast near Fujairah, while Saudi Aramco cut its January prices to Asia by a dollar a barrel.",
+      "start": 136.8,
+      "end": 151.26
+     }
+    ],
+    [
+     {
+      "i": 23,
+      "text": "In Europe, the Stoxx 600 fell 0.25%.",
+      "start": 151.54,
+      "end": 155.51
+     },
+     {
+      "i": 24,
+      "text": "Wind turbine maker Vestas fell 18.5% after a blade incident at a wind park.",
+      "start": 155.79,
+      "end": 162.0
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Companies",
+   "start": 163.13,
+   "paragraphs": [
+    [
+     {
+      "i": 25,
+      "text": "Nvidia fell about 5.7% to $130.87 after Friday's late-filing notice and disclosure of material weaknesses in its financial controls.",
+      "start": 163.13,
+      "end": 175.61
+     },
+     {
+      "i": 26,
+      "text": "Citi cut its price target to $190 from $240 but kept its buy rating.",
+      "start": 175.89,
+      "end": 182.33
+     },
+     {
+      "i": 27,
+      "text": "The board's investigation has widened to include former sales chief Jay Puri and export controls.",
+      "start": 182.61,
+      "end": 188.82
+     },
+     {
+      "i": 28,
+      "text": "On Sunday, Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or Jensen Huang committed a crime.",
+      "start": 189.1,
+      "end": 197.95
+     },
+     {
+      "i": 29,
+      "text": "Nvidia's quarterly report is due tomorrow.",
+      "start": 198.23,
+      "end": 200.81
+     }
+    ],
+    [
+     {
+      "i": 30,
+      "text": "Tesla and SpaceX said their special committees could not agree on terms, mainly valuation, and have been dissolved.",
+      "start": 201.09,
+      "end": 207.98
+     },
+     {
+      "i": 31,
+      "text": "Tesla fell about 10%.",
+      "start": 208.26,
+      "end": 209.93
+     }
+    ],
+    [
+     {
+      "i": 32,
+      "text": "Anthropic, which makes the system that writes this briefing, fell about 8% to $115.68, ending a seven-day rally.",
+      "start": 210.21,
+      "end": 219.85
+     }
+    ],
+    [
+     {
+      "i": 33,
+      "text": "Eli Lilly raised its dividend 15% and authorized up to $30 billion of buybacks.",
+      "start": 220.13,
+      "end": 226.3
+     },
+     {
+      "i": 34,
+      "text": "Verizon agreed to buy fiber provider Fidium for about $6.5 billion and wireless spectrum for $1.5 billion.",
+      "start": 226.58,
+      "end": 235.98
+     }
+    ],
+    [
+     {
+      "i": 35,
+      "text": "For insurers, a strong tornado damaged more than 200 buildings in Siloam Springs, Arkansas, injuring 36 people.",
+      "start": 236.26,
+      "end": 244.63
+     },
+     {
+      "i": 36,
+      "text": "No insured loss estimate is available yet.",
+      "start": 244.91,
+      "end": 247.55
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "The world",
+   "start": 248.68,
+   "paragraphs": [
+    [
+     {
+      "i": 37,
+      "text": "Iran's Revolutionary Guards say several more tankers hit mines and caught fire in the Strait of Hormuz; Reuters could not verify the claims.",
+      "start": 248.68,
+      "end": 257.37
+     }
+    ],
+    [
+     {
+      "i": 38,
+      "text": "Israel's parliament will vote within a week on Gadi Eisenkot's government.",
+      "start": 257.65,
+      "end": 262.17
+     },
+     {
+      "i": 39,
+      "text": "The Kremlin says no new round of three-way talks on Ukraine is planned before year-end.",
+      "start": 262.45,
+      "end": 267.38
+     }
+    ],
+    [
+     {
+      "i": 40,
+      "text": "In France, Prime Minister Lecornu is preparing to force the 2027 budget through parliament without a vote this week, which would likely bring no-confidence motions.",
+      "start": 267.66,
+      "end": 278.56
+     }
+    ],
+    [
+     {
+      "i": 41,
+      "text": "In Washington, there is still no stopgap funding bill, with government funding due to expire at the end of Friday.",
+      "start": 278.84,
+      "end": 285.39
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Coming up",
+   "start": 286.52,
+   "paragraphs": [
+    [
+     {
+      "i": 42,
+      "text": "Today brings a Reserve Bank of Australia decision, where a hold at 4.85% is expected, China's trade figures, and results from AutoZone, then Lululemon and GameStop.",
+      "start": 286.52,
+      "end": 298.98
+     },
+     {
+      "i": 43,
+      "text": "Wednesday brings China's inflation figures, a Bank of Canada decision where an increase is expected, Nvidia's quarterly report, the Federal Reserve decision at 2 in the afternoon in New York, and results from Broadcom and Adobe.",
+      "start": 299.26,
+      "end": 313.83
+     },
+     {
+      "i": 44,
+      "text": "Thursday brings consumer prices and Costco.",
+      "start": 314.11,
+      "end": 316.62
+     },
+     {
+      "i": 45,
+      "text": "That is the briefing.",
+      "start": 316.9,
+      "end": 318.06
+     },
+     {
+      "i": 46,
+      "text": "Have a good day.",
+      "start": 318.34,
+      "end": 319.34
+     }
+    ]
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Dow Jones Industrial Average",
+   "value": "50,420.61",
+   "change": "(0.67%)",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,222.54",
+   "change": "(1.02%)",
+   "dir": "down"
+  },
+  {
+   "label": "Nasdaq Composite",
+   "value": "23,826.04",
+   "change": "(1.49%)",
+   "dir": "down"
+  },
+  {
+   "label": "10-year Treasury yield",
+   "value": "5.01%",
+   "change": "0.00",
+   "dir": "flat"
+  },
+  {
+   "label": "2-year Treasury yield",
+   "value": "4.79%",
+   "change": "0.00",
+   "dir": "flat"
+  },
+  {
+   "label": "3-month Treasury bill",
+   "value": "4.37%",
+   "change": "+0.03",
+   "dir": "up"
+  },
+  {
+   "label": "Stoxx 600",
+   "value": "654.96",
+   "change": "(0.25%)",
+   "dir": "down"
+  },
+  {
+   "label": "Nvidia",
+   "value": "$130.87",
+   "change": "(≈5.7%)",
+   "dir": "down"
+  },
+  {
+   "label": "Tesla",
+   "value": "",
+   "change": "(≈10%)",
+   "dir": "down"
+  }
+ ],
+ "numbers_note": "Closing levels for Monday, December 7, 2026, with changes for the day. Treasury yields from the United States Treasury; yield changes are in percentage points for the day. Declines are in parentheses, the way an accountant writes them.",
+ "sources": [
+  {
+   "title": "AP via KRMG: How major US stock indexes fared Monday",
+   "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+  },
+  {
+   "title": "Kiplinger: Nvidia, Tesla drag the Nasdaq down",
+   "url": "https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today"
+  },
+  {
+   "title": "Motley Fool: Nasdaq slides as Nvidia's troubles deepen",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+  },
+  {
+   "title": "CNBC: SpaceX and Tesla terminate merger talks",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+  },
+  {
+   "title": "Washington Post: Tesla and SpaceX end merger talks",
+   "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+  },
+  {
+   "title": "Bloomberg: Tesla ends talks to combine with SpaceX",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
+  },
+  {
+   "title": "Chip Dispatch: Chip stocks fall 4% as Nvidia slides 5.7%",
+   "url": "https://chipdispatch.com/articles/chip-stocks-fall-4-as-nvidia-slides-5-7-on-delayed-10-q"
+  },
+  {
+   "title": "CNBC: Micron downgraded by Bernstein",
+   "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+  },
+  {
+   "title": "Yahoo Finance: Citi cuts Nvidia price target",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html"
+  },
+  {
+   "title": "The Next Web: Nvidia material weaknesses, Puri, board investigation",
+   "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+  },
+  {
+   "title": "ABC News: Blanche says no evidence Huang or Nvidia committed crime",
+   "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+  },
+  {
+   "title": "The Next Web: Blanche on ABC This Week",
+   "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
+  },
+  {
+   "title": "Motley Fool: Why Anthropic stock was down today",
+   "url": "https://www.fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today/"
+  },
+  {
+   "title": "Quartz: Eli Lilly $30 billion buyback, dividend increase",
+   "url": "https://qz.com/eli-lilly-30-billion-buyback-dividend-increase-120726"
+  },
+  {
+   "title": "Motley Fool: Eli Lilly raised its dividend 15%",
+   "url": "https://www.fool.com/investing/2026/12/07/eli-lilly-just-beat-its-own-blockbuster-drug-raised-its-dividend-15-and-announced-a-usd30-billion-buyback-is-the-stock-a-buy/"
+  },
+  {
+   "title": "StockAnalysis: Verizon buys Fidium and Array spectrum",
+   "url": "https://stockanalysis.com/news/verizon-buys-fidium-array-spectrum-8b/"
+  },
+  {
+   "title": "AccuWeather: Arkansas EF3 tornado damages more than 200 buildings",
+   "url": "https://www.accuweather.com/en/severe-weather/arkansas-ef3-tornado-damages-more-than-200-buildings-injures-dozens/1969793"
+  },
+  {
+   "title": "mlq.ai: Brent climbs as tanker attacks off the UAE lift oil",
+   "url": "https://mlq.ai/news/brent-climbs-18-to-9329-as-tanker-attacks-off-the-uae-lift-oil/"
+  },
+  {
+   "title": "Invezz: Oil price today, UAE tanker attacks",
+   "url": "https://invezz.com/ca/news/2026/12/07/oil-price-today-brent-rises-as-uae-tanker-attacks-offset-supply-glut-fears/"
+  },
+  {
+   "title": "mlq.ai: European stocks close lower as Vestas sinks",
+   "url": "https://mlq.ai/news/european-stocks-close-lower-as-vestas-sinks-18-and-chipmakers-fall/"
+  },
+  {
+   "title": "investingLive: Strong demand in three-year Treasury note sale",
+   "url": "https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/"
+  },
+  {
+   "title": "WiseVoter: Treasury sells $58 billion three-year notes",
+   "url": "https://wisevoter.com/world/us/2026/12/07/treasury-sells-58-billion-three-year-notes"
+  },
+  {
+   "title": "WiseVoter: November CPI release preview",
+   "url": "https://wisevoter.com/world/us/2026/12/07/november-cpi-release-december-2026"
+  },
+  {
+   "title": "CNBC: Fed December rate hike",
+   "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+  },
+  {
+   "title": "FXStreet: Bank of Canada December hike expected",
+   "url": "https://www.fxstreet.com/news/bank-of-canada-december-hike-to-275-expected-td-securities-202612071536"
+  },
+  {
+   "title": "investingLive: Reserve Bank of Australia set to pause at 4.85%",
+   "url": "https://investinglive.com/central-banks/rba-set-to-pause-at-4-85-after-five-hikes-but-february-stays-live/"
+  },
+  {
+   "title": "FXEmpire: Oil pulls back as traders ignore tanker attacks",
+   "url": "https://fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-pulls-back-as-traders-ignore-tanker-attacks-1650437"
+  },
+  {
+   "title": "Reuters via KELO: China's exports seen extending momentum",
+   "url": "https://kelo.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/"
+  },
+  {
+   "title": "Reuters via WTBX: China vows to push industrial upgrading",
+   "url": "https://wtbx.com/2026/12/07/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy/"
+  },
+  {
+   "title": "Reuters via WHBL: Iran says four tankers hit mines",
+   "url": "https://whbl.com/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/"
+  },
+  {
+   "title": "Al Arabiya: Iran says tankers hit mines",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz"
+  },
+  {
+   "title": "Times of Israel: Knesset vote within a week",
+   "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+  },
+  {
+   "title": "ANI: Knesset to hold confidence vote within a week",
+   "url": "https://www.aninews.in/news/world/middle-east/israels-knesset-to-hold-confidence-vote-on-eisenkot-govt-within-a-week-says-speaker20261207191617/"
+  },
+  {
+   "title": "Ukrainska Pravda: Kremlin on talks",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
+  },
+  {
+   "title": "Franceinfo: Lecornu bets on a negotiated 49.3",
+   "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/sebastien-lecornu-mise-sur-un-49-3-negocie-pour-faire-adopter-le-budget-2027-et-eviter-la-censure"
+  },
+  {
+   "title": "Political.org: Congress has days to avert shutdown",
+   "url": "https://political.org/2026/12/06/congress-has-days-to-avert-shutdown-as-fight-grows-over-whether-to-add-defense-bill-to-stopgap/"
+  },
+  {
+   "title": "StockTitan: Earnings calendar, week of December 7",
+   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+  },
+  {
+   "title": "United States Treasury daily yield curve rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  }
+ ]
+}

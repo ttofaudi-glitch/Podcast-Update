@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-08",
+   "title": "Omaha Morning Brief",
+   "dateline": "Tuesday, December 8, 2026",
+   "summary": "Stocks fall as Nvidia slides again and Tesla drops 10% after merger talks with SpaceX end; Eli Lilly announces a $30 billion buyback; Iran claims more tanker mine strikes; the Federal Reserve decides Wednesday.",
+   "duration": 319.34,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 22.99
+    },
+    {
+     "heading": "Markets",
+     "start": 98.28
+    },
+    {
+     "heading": "Companies",
+     "start": 163.13
+    },
+    {
+     "heading": "The world",
+     "start": 248.68
+    },
+    {
+     "heading": "Coming up",
+     "start": 286.52
+    }
+   ]
+  },
+  {
    "id": "2026-12-07",
    "title": "Omaha Morning Brief",
    "dateline": "Monday, December 7, 2026",
