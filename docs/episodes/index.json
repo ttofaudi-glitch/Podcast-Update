@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-09",
+   "title": "Omaha Morning Brief",
+   "dateline": "Wednesday, December 9, 2026",
+   "summary": "The Federal Reserve decides today, with an increase widely expected; stocks rebound led by software; China's trade surplus tops $1 trillion for the year; the House votes on a stopgap to March 19; Lululemon cuts its outlook.",
+   "duration": 319.34,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 24.48
+    },
+    {
+     "heading": "Markets",
+     "start": 124.01
+    },
+    {
+     "heading": "Companies",
+     "start": 192.16
+    },
+    {
+     "heading": "The world",
+     "start": 236.86
+    },
+    {
+     "heading": "Coming up",
+     "start": 283.73
+    }
+   ]
+  },
+  {
    "id": "2026-12-08",
    "title": "Omaha Morning Brief",
    "dateline": "Tuesday, December 8, 2026",
