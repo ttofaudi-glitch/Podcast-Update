@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-10",
+   "title": "Omaha Morning Brief",
+   "dateline": "Thursday, December 10, 2026",
+   "summary": "The Federal Reserve raises rates to 4% to 4.25% and projects two more increases in 2027; Treasury yields fall; Broadcom beats and lifts its outlook; the House passes a stopgap to March 19.",
+   "duration": 310.95,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 27.4
+    },
+    {
+     "heading": "Markets",
+     "start": 105.34
+    },
+    {
+     "heading": "Companies",
+     "start": 152.8
+    },
+    {
+     "heading": "The world",
+     "start": 225.26
+    },
+    {
+     "heading": "Coming up",
+     "start": 286.6
+    }
+   ]
+  },
+  {
    "id": "2026-12-09",
    "title": "Omaha Morning Brief",
    "dateline": "Wednesday, December 9, 2026",
