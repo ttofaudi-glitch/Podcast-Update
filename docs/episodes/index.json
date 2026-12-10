@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-11",
+   "title": "Omaha Morning Brief",
+   "dateline": "Friday, December 11, 2026",
+   "summary": "Stocks have their worst day since early November as inflation stays firm and worries about artificial intelligence spending return; a shutdown looks averted; Gadi Eisenkot becomes Israel's prime minister.",
+   "duration": 305.96,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 31.93
+    },
+    {
+     "heading": "Markets",
+     "start": 85.49
+    },
+    {
+     "heading": "Companies",
+     "start": 141.41
+    },
+    {
+     "heading": "The world",
+     "start": 220.6
+    },
+    {
+     "heading": "Next week",
+     "start": 265.05
+    }
+   ]
+  },
+  {
    "id": "2026-12-10",
    "title": "Omaha Morning Brief",
    "dateline": "Thursday, December 10, 2026",
