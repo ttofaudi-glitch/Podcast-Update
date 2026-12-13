@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-14",
+   "title": "Omaha Morning Brief",
+   "dateline": "Monday, December 14, 2026",
+   "summary": "Chip stocks lift the Nasdaq Friday but stocks fall for the week; oil drops 6% on hopes of calmer relations with Iran; the government stays open; Trump and Xi Jinping meet at the G20 in Miami.",
+   "duration": 303.38,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 30.2
+    },
+    {
+     "heading": "Markets",
+     "start": 65.39
+    },
+    {
+     "heading": "Companies",
+     "start": 136.79
+    },
+    {
+     "heading": "The world",
+     "start": 206.04
+    },
+    {
+     "heading": "Coming up",
+     "start": 258.45
+    }
+   ]
+  },
+  {
    "id": "2026-12-11",
    "title": "Omaha Morning Brief",
    "dateline": "Friday, December 11, 2026",

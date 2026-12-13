@@ -1,0 +1,573 @@
+{
+ "id": "2026-12-14",
+ "title": "Omaha Morning Brief",
+ "dateline": "Monday, December 14, 2026",
+ "summary": "Chip stocks lift the Nasdaq Friday but stocks fall for the week; oil drops 6% on hopes of calmer relations with Iran; the government stays open; Trump and Xi Jinping meet at the G20 in Miami.",
+ "duration": 303.38,
+ "audio": "episodes/2026-12-14/briefing.mp3",
+ "sections": [
+  {
+   "heading": "The short version",
+   "start": 0.0,
+   "paragraphs": [
+    [
+     {
+      "i": 0,
+      "text": "Good morning, Warren.",
+      "start": 0.0,
+      "end": 1.28
+     },
+     {
+      "i": 1,
+      "text": "It is Monday, December 14th.",
+      "start": 1.56,
+      "end": 3.67
+     },
+     {
+      "i": 2,
+      "text": "Chip stocks rebounded on Friday, but American stocks still lost about 3% for the week, in the week the Federal Reserve raised rates.",
+      "start": 3.95,
+      "end": 12.38
+     },
+     {
+      "i": 3,
+      "text": "Oil fell 6% on Friday to its lowest close since August, on hopes of calmer relations with Iran.",
+      "start": 12.66,
+      "end": 18.91
+     },
+     {
+      "i": 4,
+      "text": "Congress kept the government open to March 19th.",
+      "start": 19.19,
+      "end": 22.05
+     },
+     {
+      "i": 5,
+      "text": "This week brings rate decisions from three major central banks, and President Trump hosts Xi Jinping in Miami.",
+      "start": 22.33,
+      "end": 29.07
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Rates and inflation",
+   "start": 30.2,
+   "paragraphs": [
+    [
+     {
+      "i": 6,
+      "text": "Treasury yields fell.",
+      "start": 30.2,
+      "end": 31.44
+     },
+     {
+      "i": 7,
+      "text": "The 10-year ended Friday at 4.88%, down from 4.93%, and about 13 basis points lower for the week.",
+      "start": 31.72,
+      "end": 40.4
+     },
+     {
+      "i": 8,
+      "text": "The 2-year was 4.74%.",
+      "start": 40.68,
+      "end": 43.09
+     },
+     {
+      "i": 9,
+      "text": "The 3-month bill pays 4.37%, still about half a point below the 10-year.",
+      "start": 43.37,
+      "end": 48.77
+     }
+    ],
+    [
+     {
+      "i": 10,
+      "text": "Federal Reserve Governor Lisa Cook said she backed last week's increase because inflation is high and persistent.",
+      "start": 49.05,
+      "end": 56.02
+     },
+     {
+      "i": 11,
+      "text": "Futures markets put the odds of another increase at the January meeting at about three in four, up from about two in three a week earlier.",
+      "start": 56.3,
+      "end": 64.26
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Markets",
+   "start": 65.39,
+   "paragraphs": [
+    [
+     {
+      "i": 12,
+      "text": "On Friday the S&P 500 rose 0.28% to 7,066, and the Nasdaq rose 1.09% to 23,588 as chip stocks gained about 4%.",
+      "start": 65.39,
+      "end": 80.71
+     },
+     {
+      "i": 13,
+      "text": "The Dow slipped 0.31% to 48,994.",
+      "start": 80.99,
+      "end": 86.19
+     },
+     {
+      "i": 14,
+      "text": "For the week, the S&P 500 fell about 3.2% and the Dow about 3.5%.",
+      "start": 86.47,
+      "end": 93.21
+     },
+     {
+      "i": 15,
+      "text": "The S&P 500 is about 9.6% below its October record, just short of the 10% drop that marks a correction.",
+      "start": 93.49,
+      "end": 102.07
+     }
+    ],
+    [
+     {
+      "i": 16,
+      "text": "Brent crude settled at $84.77, down 7.5% for the week and about 28% below its late October peak.",
+      "start": 102.35,
+      "end": 112.12
+     },
+     {
+      "i": 17,
+      "text": "American crude settled at $77.20.",
+      "start": 112.4,
+      "end": 116.35
+     },
+     {
+      "i": 18,
+      "text": "Falling fuel costs helped airline shares.",
+      "start": 116.63,
+      "end": 119.02
+     },
+     {
+      "i": 19,
+      "text": "Gold rose about 1% to roughly $3,725 an ounce.",
+      "start": 119.3,
+      "end": 124.93
+     },
+     {
+      "i": 20,
+      "text": "In Asia on Friday, Tokyo's Nikkei fell 3.8% on worries about artificial intelligence spending, and Hong Kong's Hang Seng fell 0.9%.",
+      "start": 125.21,
+      "end": 135.66
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Companies",
+   "start": 136.79,
+   "paragraphs": [
+    [
+     {
+      "i": 21,
+      "text": "Broadcom rose 8.7% on Friday, extending its gains after strong results and a higher forecast for artificial intelligence chips.",
+      "start": 136.79,
+      "end": 145.94
+     },
+     {
+      "i": 22,
+      "text": "United Airlines rose about 11% as oil fell, while Chevron and Exxon declined.",
+      "start": 146.22,
+      "end": 151.94
+     }
+    ],
+    [
+     {
+      "i": 23,
+      "text": "Adobe shares fell further after the company forecast its slowest growth in years, and Bernstein downgraded the stock.",
+      "start": 152.22,
+      "end": 159.13
+     },
+     {
+      "i": 24,
+      "text": "Adobe does expect its share count to shrink, a sign of continued buybacks.",
+      "start": 159.41,
+      "end": 163.87
+     }
+    ],
+    [
+     {
+      "i": 25,
+      "text": "Nvidia's delayed quarterly filing discloses investigations by the Securities and Exchange Commission, the Justice Department and the Commerce Department, including export control matters, and reports weaknesses in its internal controls.",
+      "start": 164.15,
+      "end": 178.66
+     },
+     {
+      "i": 26,
+      "text": "The stock touched its lowest level of the year.",
+      "start": 178.94,
+      "end": 181.22
+     }
+    ],
+    [
+     {
+      "i": 27,
+      "text": "Shares of Anthropic, which makes the system that writes this briefing, rose about 4% on Friday.",
+      "start": 181.5,
+      "end": 187.45
+     },
+     {
+      "i": 28,
+      "text": "Research from its underwriting banks is due today, and on Tuesday about 300 million shares held by early investors become free to sell.",
+      "start": 187.73,
+      "end": 196.54
+     }
+    ],
+    [
+     {
+      "i": 29,
+      "text": "The family that controls Lego agreed to buy the rest of Merlin Entertainments, the Legoland operator, from Blackstone and its partners.",
+      "start": 196.82,
+      "end": 204.91
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "The world",
+   "start": 206.04,
+   "paragraphs": [
+    [
+     {
+      "i": 30,
+      "text": "The Senate passed the stopgap spending bill 82 to 14 on Friday, and President Trump signed it, so there is no shutdown.",
+      "start": 206.04,
+      "end": 213.29
+     },
+     {
+      "i": 31,
+      "text": "The bill funds most of the government to March 19th.",
+      "start": 213.57,
+      "end": 216.54
+     }
+    ],
+    [
+     {
+      "i": 32,
+      "text": "In France, Prime Minister Lecornu survived two no-confidence votes after the National Rally abstained; he had agreed to raise pensions in line with inflation.",
+      "start": 216.82,
+      "end": 226.97
+     },
+     {
+      "i": 33,
+      "text": "He then forced through the revenue part of the budget, so more votes are coming.",
+      "start": 227.25,
+      "end": 231.43
+     }
+    ],
+    [
+     {
+      "i": 34,
+      "text": "Oil traders read a House vote to limit the war with Iran, and Israel's new government under Gadi Eisenkot, as signs of possible de-escalation.",
+      "start": 231.71,
+      "end": 240.91
+     },
+     {
+      "i": 35,
+      "text": "There is no ceasefire, and tanker traffic through the Strait of Hormuz remains a small fraction of normal.",
+      "start": 241.19,
+      "end": 247.01
+     }
+    ],
+    [
+     {
+      "i": 36,
+      "text": "China's leaders said they will make fiscal policy more active next year and keep monetary policy moderately loose, with a focus on domestic demand and jobs.",
+      "start": 247.29,
+      "end": 257.32
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "Coming up",
+   "start": 258.45,
+   "paragraphs": [
+    [
+     {
+      "i": 37,
+      "text": "The G20 summit opens today at Doral, near Miami.",
+      "start": 258.45,
+      "end": 261.84
+     },
+     {
+      "i": 38,
+      "text": "China confirmed Xi Jinping will attend, and United States officials say President Trump will host him for dinner on Tuesday.",
+      "start": 262.12,
+      "end": 269.52
+     },
+     {
+      "i": 39,
+      "text": "Oracle reports after the market closes today, Lennar on Wednesday, and Micron, Accenture and Nike on Thursday.",
+      "start": 269.8,
+      "end": 276.78
+     },
+     {
+      "i": 40,
+      "text": "Japan's Tankan business survey comes out today.",
+      "start": 277.06,
+      "end": 279.86
+     },
+     {
+      "i": 41,
+      "text": "American producer prices are out Tuesday, and retail sales and industrial production on Wednesday.",
+      "start": 280.14,
+      "end": 286.26
+     },
+     {
+      "i": 42,
+      "text": "On Thursday, markets expect the Bank of England and the European Central Bank to raise rates.",
+      "start": 286.54,
+      "end": 292.38
+     },
+     {
+      "i": 43,
+      "text": "On Friday, the Bank of Japan is expected to raise its rate to 1.5%, the highest since 1995.",
+      "start": 292.66,
+      "end": 300.66
+     },
+     {
+      "i": 44,
+      "text": "That is the briefing.",
+      "start": 300.94,
+      "end": 302.1
+     },
+     {
+      "i": 45,
+      "text": "Have a good day.",
+      "start": 302.38,
+      "end": 303.38
+     }
+    ]
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Dow Jones Industrial Average",
+   "value": "48,993.88",
+   "change": "(0.31%)",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,066.17",
+   "change": "+0.28%",
+   "dir": "up"
+  },
+  {
+   "label": "Nasdaq Composite",
+   "value": "23,587.96",
+   "change": "+1.09%",
+   "dir": "up"
+  },
+  {
+   "label": "10-year Treasury yield",
+   "value": "4.88%",
+   "change": "(0.05)",
+   "dir": "down"
+  },
+  {
+   "label": "2-year Treasury yield",
+   "value": "4.74%",
+   "change": "(0.04)",
+   "dir": "down"
+  },
+  {
+   "label": "3-month Treasury bill",
+   "value": "4.37%",
+   "change": "+0.01",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude, per barrel",
+   "value": "$84.77",
+   "change": "(6.00%)",
+   "dir": "down"
+  },
+  {
+   "label": "West Texas Intermediate crude, per barrel",
+   "value": "$77.20",
+   "change": "(5.75%)",
+   "dir": "down"
+  }
+ ],
+ "numbers_note": "Closing levels for Friday, December 11, 2026, with changes for the day. Treasury yields from the United States Treasury; yield changes are in percentage points for the day. Declines are in parentheses, the way an accountant writes them.",
+ "sources": [
+  {
+   "title": "CNBC: Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Eurasia Business News: Stock market at close, December 11, 2026",
+   "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+  },
+  {
+   "title": "Portfolio Terminal: Stock market close, December 11, 2026",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+  },
+  {
+   "title": "Swingfolio: Weekend review, December 12, 2026",
+   "url": "https://swingfolio.com/daily/us/2026-12-12/weekend"
+  },
+  {
+   "title": "United States Treasury daily yield curve rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "title": "Longbridge: Treasury yields, December 11",
+   "url": "https://longbridge.com/en/news/308519406"
+  },
+  {
+   "title": "Yahoo Finance / Reuters: Fed's Cook on inflation",
+   "url": "https://finance.yahoo.com/economy/policy/articles/feds-cook-says-financial-system-191732752.html"
+  },
+  {
+   "title": "Unusual Whales: January Fed hike odds jump",
+   "url": "https://unusualwhales.com/news/fed-january-hike-odds-jump-in-week-of-rate-increase-weekly-board-2026-12-11"
+  },
+  {
+   "title": "EnergyNow: Oil prices plunge on Iran peace hopes",
+   "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+  },
+  {
+   "title": "FinanceFeeds: Brent $84.77 after 6% drop, lowest since August",
+   "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+  },
+  {
+   "title": "Kitco: Gold and silver rebound, crude oil retreats",
+   "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
+  },
+  {
+   "title": "Jiji: Nikkei closes down",
+   "url": "https://jen.jiji.com/business/markets/2026121101040/"
+  },
+  {
+   "title": "Longbridge: Hang Seng closes lower",
+   "url": "https://longbridge.com/en/news/308454620"
+  },
+  {
+   "title": "NPR: Senate passes stopgap bill, narrowly averting government shutdown",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
+  },
+  {
+   "title": "The Hill: Trump signs government funding bill",
+   "url": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/"
+  },
+  {
+   "title": "Courthouse News: Lecornu survives no-confidence votes",
+   "url": "https://www.courthousenews.com/french-pm-lecornu-survives-no-confidence-votes-as-far-right-declines-to-topple-government/"
+  },
+  {
+   "title": "SCMP: France's government survives no-confidence vote",
+   "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote"
+  },
+  {
+   "title": "The Hill: House passes fourth Iran war powers resolution",
+   "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
+  },
+  {
+   "title": "Al Jazeera: Eisenkot wins confidence vote",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+  },
+  {
+   "title": "Xinhua: Central Economic Work Conference",
+   "url": "https://english.news.cn/20261210/14e610ef10fe4f60b0230a00121b5958/c.html"
+  },
+  {
+   "title": "Euronews: US gears up to host G20 leaders summit in Miami",
+   "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
+  },
+  {
+   "title": "NPR: All eyes are on Trump and Xi at the Miami G20 summit",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit"
+  },
+  {
+   "title": "The Hill: Xi Jinping to attend G20 summit in Florida",
+   "url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/"
+  },
+  {
+   "title": "Jiji: Tankan expected to improve",
+   "url": "https://jen.jiji.com/business/economy/2026121100444/"
+  },
+  {
+   "title": "Jiji: Bank of Japan plans December rate increase",
+   "url": "https://jen.jiji.com/business/economy/2026121001130/"
+  },
+  {
+   "title": "FX Broker Trust: Market preview, December 14 to 18",
+   "url": "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+  },
+  {
+   "title": "Global View: Central bank super Thursday",
+   "url": "https://global-view.com/gv-radar-central-bank-super-thursday/"
+  },
+  {
+   "title": "CNBC: Stocks moving the most, December 11",
+   "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
+   "title": "Motley Fool: Why Broadcom stock is jumping again",
+   "url": "https://fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again"
+  },
+  {
+   "title": "Unusual Whales: Stock market close, oil slide",
+   "url": "https://unusualwhales.com/news/stock-market-close-oil-slide-energy-gamestop-2026-12-11"
+  },
+  {
+   "title": "Motley Fool: Adobe's new CEO forecasts slowest growth in years",
+   "url": "https://www.fool.com/investing/2026/12/12/adobe-s-new-ceo-just-forecast-the-company-s-slowest-growth-in-years-here-s-what-i-think-of-the-stock-now/"
+  },
+  {
+   "title": "MarketBeat: Barclays cuts Adobe target",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-adobe-nasdaq-adbe-stock-price-target-cut-by-barclays-2026-12-11/"
+  },
+  {
+   "title": "CNBC: Nvidia files delayed 10-Q",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "title": "Nvidia quarterly report (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+  },
+  {
+   "title": "Yahoo Finance: Nvidia stock hits 2026 low",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
+  },
+  {
+   "title": "Bloomberg: Anthropic analyst recommendations due",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger"
+  },
+  {
+   "title": "FinanceFeeds: Anthropic lock-up expiration, 303 million shares",
+   "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+  },
+  {
+   "title": "Attractions Magazine: Lego family to buy Merlin",
+   "url": "https://attractionsmagazine.com/lego-family-merlin-legoland-acquisition/"
+  },
+  {
+   "title": "The Boston Report: KIRKBI buys rest of Merlin Entertainments",
+   "url": "https://thebostonreport.com/2026/12/13/lego-family-kirkbi-buys-rest-of-merlin-entertainments"
+  },
+  {
+   "title": "Stock Titan: Oracle sets date for second-quarter results",
+   "url": "https://www.stocktitan.net/news/ORCL/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-l6uhr7b1tkes.html"
+  },
+  {
+   "title": "Stock Titan: Lennar fourth-quarter earnings broadcast",
+   "url": "https://www.stocktitan.net/news/LEN/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-oq8mg2j4rmx1.html"
+  },
+  {
+   "title": "Startup Fortune: Nike, Oracle and Micron headline earnings week",
+   "url": "https://startupfortune.com/nike-oracle-and-micron-headline-a-crowded-earnings-week-starting-december-14/"
+  }
+ ]
+}
