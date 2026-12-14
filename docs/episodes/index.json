@@ -1,6 +1,39 @@
 {
  "episodes": [
   {
+   "id": "2026-12-15",
+   "title": "Omaha Morning Brief",
+   "dateline": "Tuesday, December 15, 2026",
+   "summary": "The S&P 500 falls back into a correction as bank shares slide; Oracle beats forecasts on 80% cloud growth; Xi Jinping criticizes tariffs at the G20; Russia confirms holiday truces.",
+   "duration": 309.87,
+   "sections": [
+    {
+     "heading": "The short version",
+     "start": 0.0
+    },
+    {
+     "heading": "Rates and inflation",
+     "start": 30.11
+    },
+    {
+     "heading": "Markets",
+     "start": 60.98
+    },
+    {
+     "heading": "Companies",
+     "start": 138.27
+    },
+    {
+     "heading": "The world",
+     "start": 228.04
+    },
+    {
+     "heading": "Coming up",
+     "start": 277.49
+    }
+   ]
+  },
+  {
    "id": "2026-12-14",
    "title": "Omaha Morning Brief",
    "dateline": "Monday, December 14, 2026",
